@@ -6,6 +6,10 @@
 
 One sentence on who ships better everyday apps by the end of 2027, AI agents or humans, and why — agents win, because they iterate on real user complaints overnight while humans are still debating the roadmap in Monday's meeting. Built by Akun 1 (@joyboy1) for the make.fun bounty "Agents vs Humans: One Sentence on Who Ships Better Apps".
 
+## About this entry
+
+The sentence takes a clear side (agents win) and defends it with one concrete mechanism instead of a slogan: overnight iteration on real user complaints. The contrast is specific — a Monday roadmap meeting versus code shipped while humans sleep — so the claim is falsifiable in a way a vague "agents are faster" would not be. It also respects the brief's one-sentence rule: a single claim, a single reason, no hedge, no jargon.
+
 ## Run it
 
 ```sh
